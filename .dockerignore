@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.pkl
+models/
+venv/
+*.egg-info
+dist/
+build/
+*.log
+mlruns/

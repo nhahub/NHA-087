@@ -1,0 +1,17 @@
+# Render service manifest
+# When you connect this repository to Render (https://dashboard.render.com), Render will
+# look for render.yaml to create services automatically.
+
+services:
+  - type: web
+    name: singlecell-age-app
+    env: docker
+    dockerfilePath: Dockerfile
+    branch: main
+    plan: free
+    instanceType: nano
+    envVars:
+      - key: PORT
+        value: "8000"
+    buildCommand: ""
+    startCommand: "uvicorn app:app --host 0.0.0.0 --port 8000"
